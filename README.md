@@ -5,7 +5,7 @@
 
 - 脚本源码：[`Bilibili_Anti_Tracking.user.js`](./Bilibili_Anti_Tracking.user.js)
 - 直接安装（GitHub）：<https://raw.githubusercontent.com/GTX300011/Bilibili_Anti_Tracking/main/Bilibili_Anti_Tracking.user.js>
-- Greasy Fork：<https://greasyfork.org/zh-CN/scripts/609817>
+- Greasy Fork：<https://greasyfork.org/zh-CN/scripts/609718>
 - 仓库：<https://github.com/GTX300011/Bilibili_Anti_Tracking>
 
 ## 效果
