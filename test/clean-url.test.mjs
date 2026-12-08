@@ -64,6 +64,14 @@ test('移动端分享参数被去掉，keyword / mid 保留', () => {
   );
 });
 
+test('搜索页去参数时保留完整编码的 keyword', () => {
+  const { api } = load('https://www.bilibili.com/');
+  assert.equal(
+    api.cleanUrl('https://search.bilibili.com/all?keyword=%E5%8E%9F%E7%A5%9E&spm_id_from=333.1007&sort=totalrank'),
+    'https://search.bilibili.com/all?keyword=%E5%8E%9F%E7%A5%9E&sort=totalrank'
+  );
+});
+
 test('没有跟踪参数时原样返回同一个字符串', () => {
   const { api } = load('https://www.bilibili.com/');
   const input = 'https://www.bilibili.com/video/BV1?p=2#reply';
