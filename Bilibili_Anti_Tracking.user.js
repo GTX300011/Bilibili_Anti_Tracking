@@ -1,10 +1,13 @@
 // ==UserScript==
 // @name         Bilibili 去跟踪参数
 // @namespace    https://github.com/GTX300011/Bilibili_Anti_Tracking
-// @version      1.0.0
-// @description  打开 B 站时自动去掉 spm_id_from / trackid / vd_source / share_* 等跟踪参数，地址栏、站内路由、链接点击和 window.open 都会被清理；与「原页面打开（增强版）」等 B 站脚本共存不冲突。
+// @version      1.0.1
+// @description  打开 B 站时自动去掉 spm_id_from、trackid、vd_source、share_* 等跟踪参数：地址栏、站内路由、链接点击和 window.open 都会清理，不影响播放与站内跳转。
 // @author       GTX300011
 // @license      MIT
+// @tag          bilibili
+// @tag          去跟踪参数
+// @tag          隐私保护
 // @homepageURL  https://github.com/GTX300011/Bilibili_Anti_Tracking
 // @supportURL   https://github.com/GTX300011/Bilibili_Anti_Tracking/issues
 // @match        *://*.bilibili.com/*
